@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Joanna Bui© — Creative</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Joanna Bui — creative direction and photography. Five rolls, one miscellany.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..600,0..100&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body data-v="intro">
+
+  <header>
+    <a class="logo" href="#wall"><b>Joanna Bui<sup>©</sup></b><span id="tagline"></span></a>
+    <nav>
+      <a href="#wall" data-v="wall"><i>(A)</i> Miscellany</a>
+      <a href="#index" data-v="index"><i>(B)</i> Archive</a>
+      <a href="#about" data-v="about"><i>(C)</i> About</a>
+    </nav>
+    <div class="clock"><span id="city"></span> <span id="time">00:00:00</span></div>
+  </header>
+
+  <main>
+    <!-- Landing: the name in the middle of the paper, click to enter -->
+    <section id="v-intro" class="view">
+      <a class="enter" href="#wall">Joanna Bui<sup>©</sup></a>
+    </section>
+
+    <!-- (A) Miscellany: an endless, draggable wall of every photo -->
+    <section id="v-wall" class="view">
+      <div id="wall"><div id="plane"></div></div>
+    </section>
+
+    <!-- A single photo opened from the wall -->
+    <section id="v-photo" class="view"></section>
+
+    <!-- (B) Archive: the index of rolls -->
+    <section id="v-index" class="view"></section>
+
+    <!-- One roll, laid out like a magazine -->
+    <section id="v-book" class="view"></section>
+
+    <!-- (C) About -->
+    <section id="v-about" class="view"></section>
+  </main>
+
+  <footer>
+    <div class="f1" id="f1"></div>
+    <div class="f2" id="f2"></div>
+    <div class="f3" id="f3"></div>
+  </footer>
+
+  <script src="data.js?v=2"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
