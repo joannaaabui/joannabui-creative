@@ -73,7 +73,7 @@
       a.className = "t"; a.href = `#archive/${p.id}`;
       a.style.width = W.cw + "px"; a.style.height = W.ch + "px";
       const fw = m.iw, ih = p.o ? Math.round(m.iw * 2 / 3) : m.ih;   // landscape frames: same width as a portrait one, two-thirds as tall
-      a.innerHTML = `<div class="fr" style="width:${fw}px;height:${ih}px"><img alt="${esc(r.title)} — ${pad(p.n)}" loading="lazy" decoding="async" src="${p.src}"></div>`;
+      a.innerHTML = `<div class="fr" style="width:${fw}px;height:${ih}px"><img alt="${esc(r.title)} — ${pad(p.n)}" decoding="async" src="${p.src}"></div>`;
       a.addEventListener("click", e => { if (W.moved) { e.preventDefault(); } });
       plane.appendChild(a);
       W.tiles.push(a);
